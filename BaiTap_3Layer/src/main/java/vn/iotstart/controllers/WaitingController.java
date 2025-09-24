@@ -14,7 +14,7 @@ import java.io.IOException;
  * Servlet implementation class WaitingController
  */
 
-@SuppressWarnings("serial")
+
 @WebServlet(urlPatterns = "/waiting")
 public class WaitingController extends HttpServlet {
 	private static final long serialVersionUID = 1L;
@@ -37,7 +37,7 @@ public class WaitingController extends HttpServlet {
 			UserModel u = (UserModel) session.getAttribute("account");
 			req.setAttribute("username", u.getUsername());
 			if (u.getRoleid() == 1) {
-				resp.sendRedirect(req.getContextPath() + "/admin/home");
+				resp.sendRedirect(req.getContextPath() + "/admin/category");
 			}
 			else if(u.getRoleid() == 2) {
 				resp.sendRedirect(req.getContextPath()+"/manager/home");

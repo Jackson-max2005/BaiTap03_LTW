@@ -13,5 +13,7 @@ public interface IUserDao {
 	boolean checkExistPhone(String phone);
 	UserModel get_user(String username);
 	void updatePassword(String username, String password);
+	
+	
 
 }

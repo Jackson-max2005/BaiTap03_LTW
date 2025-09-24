@@ -1,13 +1,13 @@
-package vn.iotstart.impl;
+package vn.iotstart.services.impl;
 
 import java.sql.Date;
 
-import vn.iotstart.dao.IUserDao;
+
+import vn.iotstart.dao.impl.*;
 import vn.iotstart.models.UserModel;
 import vn.iotstart.services.IUserService;
 
 public class UserServiceImpl implements IUserService {
-	
 	UserDaoImpl userDao = new UserDaoImpl();
 
 	@Override
